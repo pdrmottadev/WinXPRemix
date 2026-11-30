@@ -18,6 +18,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
   extension metadata. Screenshots were renamed to English file names, and the wallpaper is now
   called "Hill".
 
+### Fixed
+
+- GNOME 51: the lock screen extension was refused as out of date, so the lock screen fell back
+  to the default theme. It now declares GNOME 51, and `install.sh` also declares the running
+  Shell when it is newer than the versions listed.
+- GNOME 51: the welcome panel with the password field on the lock screen was stretched to a
+  fixed 550px, leaving its bottom half empty. It fits its content again.
+
 ## 1.1.1 - 2026-10-25
 
 ### Fixed

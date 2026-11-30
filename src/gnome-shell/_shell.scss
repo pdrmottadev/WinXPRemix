@@ -787,9 +787,12 @@ StEntry StLabel.hint-text {
 .unlock-dialog .login-dialog-prompt-layout {
   @include welcome-panel;
   padding: 24px;
+  // GNOME 51 gives the prompt a fixed 550px height, which left the bottom of
+  // the panel empty. The message label already reserves room for one line.
+  height: auto;
 }
 
-// AuthPrompt has a second .login-dialog-prompt-layout inside (the password one)
+// GNOME 50: AuthPrompt has a second .login-dialog-prompt-layout inside (the password one)
 .unlock-dialog .login-dialog-prompt-layout .login-dialog-prompt-layout {
   background-gradient-direction: none;
   background-color: transparent;
@@ -837,6 +840,20 @@ StEntry StLabel.hint-text {
 
 .unlock-dialog .login-dialog-prompt-entry .peek-password {
   color: rgba(27, 29, 34, 0.7);
+}
+
+// GNOME 51: the "next" arrow sits inside the white field
+.unlock-dialog .login-dialog-button.next-button {
+  color: rgba(27, 29, 34, 0.7);
+}
+
+.unlock-dialog .login-dialog-button.next-button:hover,
+.unlock-dialog .login-dialog-button.next-button:focus {
+  color: $selection;
+}
+
+.unlock-dialog .login-dialog-button.next-button:insensitive {
+  color: rgba(27, 29, 34, 0.3);
 }
 
 .unlock-dialog .button,

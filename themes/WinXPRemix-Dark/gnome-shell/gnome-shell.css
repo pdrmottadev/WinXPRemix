@@ -750,6 +750,7 @@ StEntry StLabel.hint-text {
   border-radius: 18px;
   box-shadow: none;
   padding: 24px;
+  height: auto;
 }
 
 .unlock-dialog .login-dialog-prompt-layout .login-dialog-prompt-layout {
@@ -795,6 +796,19 @@ StEntry StLabel.hint-text {
 
 .unlock-dialog .login-dialog-prompt-entry .peek-password {
   color: rgba(27, 29, 34, 0.7);
+}
+
+.unlock-dialog .login-dialog-button.next-button {
+  color: rgba(27, 29, 34, 0.7);
+}
+
+.unlock-dialog .login-dialog-button.next-button:hover,
+.unlock-dialog .login-dialog-button.next-button:focus {
+  color: #316ac5;
+}
+
+.unlock-dialog .login-dialog-button.next-button:insensitive {
+  color: rgba(27, 29, 34, 0.3);
 }
 
 .unlock-dialog .button,
